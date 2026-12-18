@@ -1,0 +1,17 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# SQLite database
+datalens.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
