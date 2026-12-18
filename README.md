@@ -1,4 +1,4 @@
-# DataLens 📊
+# 📊 DataLens
 
 **CSV Data Analysis and Quality Checker**
 
@@ -15,6 +15,26 @@ DataLens is a Python-based application that analyses CSV datasets and identifies
 - Visualise missing values using bar charts.
 - Store dataset information and analysis results using SQLite.
 - Download column-wise analysis as a CSV report.
+
+## Screenshots
+
+### 1. Introduction
+![Introduction](screenshots/01-introduction.png)
+
+### 2. Dataset Overview
+![Dataset Overview](screenshots/02-dataset-overview.png)
+
+### 3. Dataset Preview
+![Dataset Preview](screenshots/03-dataset-preview.png)
+
+### 4. Data Quality Analysis
+![Quality Analysis](screenshots/04-quality-analysis.png)
+
+### 5. Missing Values Visualization
+![Missing Values](screenshots/05-missing-values-chart.png)
+
+### 6. Download Analysis
+![Download Analysis](screenshots/06-download-analysis.png)
 
 ## Technologies Used
 
@@ -35,6 +55,13 @@ DataLens/
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
+├── screenshots/
+│   ├── 01-introduction.png
+│   ├── 02-dataset-overview.png
+│   ├── 03-dataset-preview.png
+│   ├── 04-quality-analysis.png
+│   ├── 05-missing-values-chart.png
+│   └── 06-download-analysis.png
 └── data/
     └── students.csv
 ```
