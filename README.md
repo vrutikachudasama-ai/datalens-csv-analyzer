@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DataLens 📊
 
 **CSV Data Analysis and Quality Checker**
@@ -45,13 +44,13 @@ DataLens/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vrutikachudasama-ai/datalens-csv-analyzer.git
 ```
 
 2. Open the project folder:
 
 ```bash
-cd DataLens
+cd datalens-csv-analyzer
 ```
 
 3. Install the required libraries:
@@ -65,8 +64,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-
-5. Open the local URL provided by Streamlit and upload a CSV file.
 
 ## How It Works
 
@@ -84,6 +81,3 @@ Core application implemented and tested with different CSV datasets.
 ## Author
 
 Developed as a Python, Database Management and Data Analysis project.
-=======
-# datalens-csv-analyzer
->>>>>>> c174fe1a4767f3e92526eb8ab44dd784d5982d86
